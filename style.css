@@ -1,4 +1,7 @@
 
+/* ==========================================
+   1. GENERAL SETTINGS
+========================================== */
 
 * {
     margin: 0;
@@ -30,6 +33,9 @@ body {
 }
 
 
+/* ==========================================
+   2. NAVIGATION
+========================================== */
 
 header {
     width: 100%;
@@ -67,7 +73,7 @@ header {
     color: var(--gray);
     text-decoration: none;
     font-size: 14px;
-    transition: 0.3s;
+    transition: color 0.3s;
 }
 
 .nav-links a:hover,
@@ -76,7 +82,9 @@ header {
 }
 
 
-
+/* ==========================================
+   3. HOME PAGE
+========================================== */
 
 .hero {
     max-width: 1200px;
@@ -127,7 +135,9 @@ header {
 }
 
 
-
+/* ==========================================
+   4. MAIN BUTTON
+========================================== */
 
 .main-button {
     display: inline-block;
@@ -147,11 +157,10 @@ header {
     font-size: 14px;
     font-weight: bold;
 
-    transition: 0.3s;
+    transition: box-shadow 0.3s;
 }
 
 .main-button:hover {
-    transform: translateY(-4px);
     box-shadow: 0 8px 25px #8739db55;
 }
 
@@ -178,12 +187,11 @@ header {
 
     padding: 30px;
 
-    transition: 0.3s;
+    transition: border-color 0.3s;
 }
 
 .bottom-card:hover {
     border-color: var(--purple);
-    transform: translateY(-5px);
 }
 
 .bottom-card h3 {
@@ -204,7 +212,7 @@ header {
     text-decoration: none;
     font-size: 14px;
     font-weight: bold;
-    transition: 0.3s;
+    transition: color 0.3s;
 }
 
 .bottom-card a:hover {
@@ -293,9 +301,6 @@ header {
     gap: 30px;
 }
 
-
-/* WORK PAGE CARDS */
-
 .about-card {
     position: relative;
 
@@ -315,7 +320,7 @@ header {
     border-radius: 12px;
 
     overflow: hidden;
-    transition: 0.3s;
+    transition: border-color 0.3s;
 }
 
 .about-card::before {
@@ -335,14 +340,8 @@ header {
 }
 
 .about-card:hover {
-    transform: translateY(-5px);
     border-color: var(--purple);
-
-    box-shadow: 0 15px 40px #00000030;
 }
-
-
-/* WORK CARD NUMBERS */
 
 .card-number {
     font-size: 65px;
@@ -361,9 +360,6 @@ header {
     opacity: 0.85;
 }
 
-
-/* WORK CARD LABELS */
-
 .card-label {
     color: var(--red);
     font-size: 11px;
@@ -372,17 +368,11 @@ header {
     margin-bottom: 15px;
 }
 
-
-/* WORK CARD HEADINGS */
-
 .card-content h2 {
     color: var(--white);
     font-size: 28px;
     margin-bottom: 20px;
 }
-
-
-/* WORK CARD PARAGRAPHS */
 
 .card-content > p:last-child {
     color: var(--gray);
@@ -416,11 +406,8 @@ header {
     border-radius: 14px;
 
     overflow: hidden;
-    transition: 0.3s;
+    transition: border-color 0.3s;
 }
-
-
-/* COLORED LEFT BORDER */
 
 .personal-section::before {
     content: "";
@@ -438,18 +425,9 @@ header {
     );
 }
 
-
-/* PERSONAL SECTION HOVER */
-
 .personal-section:hover {
-    transform: translateY(-5px);
     border-color: var(--purple);
-
-    box-shadow: 0 15px 40px #00000030;
 }
-
-
-/* PERSONAL SECTION NUMBERS */
 
 .section-number {
     font-size: 65px;
@@ -467,9 +445,6 @@ header {
 
     opacity: 0.85;
 }
-
-
-/* PERSONAL SECTION CONTENT */
 
 .personal-content h2 {
     font-size: 30px;
@@ -529,16 +504,7 @@ header {
     height: 100%;
 
     object-fit: cover;
-
-    transition: 0.5s;
 }
-
-.food-image:hover img {
-    transform: scale(1.05);
-}
-
-
-/* FOOD IMAGE CAPTION */
 
 .image-caption {
     position: absolute;
@@ -600,23 +566,11 @@ header {
     height: 100%;
 
     object-fit: cover;
-
-    transition: 0.5s;
 }
-
-.japan-image:hover img {
-    transform: scale(1.08);
-}
-
-
-/* LARGE JAPAN IMAGE */
 
 .japan-main {
     grid-row: span 2;
 }
-
-
-/* JAPAN IMAGE CAPTIONS */
 
 .japan-image span {
     position: absolute;
@@ -760,7 +714,7 @@ footer p {
     }
 
 
-    /* SHARED ABOUT / WORK HEADING */
+    /* ABOUT / WORK HEADING */
 
     .about-page {
         padding: 65px 25px;
@@ -771,7 +725,7 @@ footer p {
     }
 
 
-    /* WORK PAGE CARDS */
+    /* WORK CARDS */
 
     .about-card {
         grid-template-columns: 1fr;
@@ -877,4 +831,3 @@ footer p {
     }
 
 }
-
